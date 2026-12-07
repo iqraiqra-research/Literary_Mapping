@@ -1,0 +1,3127 @@
+[
+  {
+    "name": "Model Town",
+    "category": "Town",
+    "aliases": [
+      "ماڈل ٹاؤن"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Johar Town",
+    "category": "Town",
+    "aliases": [
+      "جوہر ٹاؤن"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.469323,
+    "lng": 74.251119,
+    "source": "OpenStreetMap / HOT embedded · node/4396285396"
+  },
+  {
+    "name": "Faisal Town",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Garden Town",
+    "category": "Town",
+    "aliases": [
+      "گارڈن ٹاؤن"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Muslim Town",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Allama Iqbal Town",
+    "category": "Town",
+    "aliases": [
+      "Iqbal Town"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Samanabad",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.544338,
+    "lng": 74.295227,
+    "source": "OpenStreetMap / HOT embedded · node/4503809993"
+  },
+  {
+    "name": "Township",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Green Town",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Shahdara",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Gulberg",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Shadman",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Ichhra",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Mozang",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore Cantonment",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.530547,
+    "lng": 74.361125,
+    "source": "OpenStreetMap / HOT embedded · node/2433364441"
+  },
+  {
+    "name": "Walled City",
+    "category": "Neighborhood",
+    "aliases": [
+      "Androon Lahore",
+      "اندرون لاہور"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Garhi Shahu",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Misri Shah",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Baghbanpura",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.579416,
+    "lng": 74.370783,
+    "source": "OpenStreetMap / HOT embedded · node/8058806340"
+  },
+  {
+    "name": "Harbanspura",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.569025,
+    "lng": 74.436553,
+    "source": "OpenStreetMap / HOT embedded · node/11747136390"
+  },
+  {
+    "name": "Islampura",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Krishan Nagar",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Gawalmandi",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Sant Nagar",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Nishtar Colony",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Sanda",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Chung",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Sabzazar",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.510123,
+    "lng": 74.272844,
+    "source": "OpenStreetMap / HOT embedded · node/5844889656"
+  },
+  {
+    "name": "DHA Lahore",
+    "category": "Housing society",
+    "aliases": [
+      "Defence Housing Authority Lahore",
+      "Defence Lahore",
+      "DHA",
+      "ڈی ایچ اے"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Bahria Town",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Askari",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lake City",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Valencia",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Wapda Town",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.439413,
+    "lng": 74.272876,
+    "source": "OpenStreetMap / HOT embedded · node/5609006321"
+  },
+  {
+    "name": "Paragon City",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Park View City",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Punjab Cooperative Housing Society",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "State Life Housing Society",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Eden City",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Sui Gas Housing Society",
+    "category": "Housing society",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Mall Road",
+    "category": "Street / road",
+    "aliases": [
+      "The Mall",
+      "Shahrah-e-Quaid-e-Azam",
+      "مال روڈ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Ferozepur Road",
+    "category": "Street / road",
+    "aliases": [
+      "Ferozpur Road"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Canal Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.560945,
+    "lng": 74.374059,
+    "source": "OpenStreetMap / HOT embedded · waterways:way/715185777"
+  },
+  {
+    "name": "Jail Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.535459,
+    "lng": 74.341041,
+    "source": "OpenStreetMap / HOT embedded · node/6390377987"
+  },
+  {
+    "name": "Main Boulevard",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Multan Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Circular Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "MM Alam Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Davis Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lawrence Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Queen's Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Hall Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Raiwind Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Bedian Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Burki Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "College Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Peco Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Wahdat Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.494689,
+    "lng": 74.263366,
+    "source": "OpenStreetMap / HOT embedded · node/5844889654"
+  },
+  {
+    "name": "Brandreth Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "McLeod Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Empress Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Abbot Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Ravi Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Charing Cross",
+    "category": "Chowk / intersection",
+    "aliases": [
+      "Faisal Chowk",
+      "Chairing Cross",
+      "چیرنگ کراس"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "Mall Road"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Kalma Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Liberty Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Yateem Khana Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Qartaba Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "GPO Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Bhatta Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.487521,
+    "lng": 74.412082,
+    "source": "OpenStreetMap / HOT embedded · node/4704694321"
+  },
+  {
+    "name": "Thokar Niaz Baig",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.473642,
+    "lng": 74.241825,
+    "source": "OpenStreetMap / HOT embedded · node/5844889651"
+  },
+  {
+    "name": "Jinnah Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Yadgar Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Mochi Gate Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Barkat Market",
+    "category": "Market / bazaar",
+    "aliases": [
+      "Barkat Mkt",
+      "برکت مارکیٹ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "Garden Town"
+    ],
+    "lat": 31.499972,
+    "lng": 74.321089,
+    "source": "OpenStreetMap / HOT embedded · node/303062728"
+  },
+  {
+    "name": "Liberty Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.51128,
+    "lng": 74.345008,
+    "source": "OpenStreetMap / HOT embedded · node/99021896"
+  },
+  {
+    "name": "Anarkali Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Urdu Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Ichhra Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Shah Alam Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.577838,
+    "lng": 74.317898,
+    "source": "OpenStreetMap / HOT embedded · node/5265517204"
+  },
+  {
+    "name": "Hafeez Centre",
+    "category": "Market / bazaar",
+    "aliases": [
+      "Hafeez Center"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.51607,
+    "lng": 74.342986,
+    "source": "OpenStreetMap / HOT embedded · buildings:way/291831346"
+  },
+  {
+    "name": "Moon Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.475111,
+    "lng": 74.304896,
+    "source": "OpenStreetMap / HOT embedded · way/333790345"
+  },
+  {
+    "name": "Akbari Mandi",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Azam Cloth Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Pace Shopping Centre",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Ghalib Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.512506,
+    "lng": 74.355013,
+    "source": "OpenStreetMap / HOT embedded · node/8406781943"
+  },
+  {
+    "name": "Main Market Gulberg",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Karim Block Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Panorama Centre",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Landa Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Kashmiri Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Packages Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.471183,
+    "lng": 74.356026,
+    "source": "OpenStreetMap / HOT embedded · node/5096092621"
+  },
+  {
+    "name": "Emporium Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.467028,
+    "lng": 74.265983,
+    "source": "OpenStreetMap / HOT embedded · way/620739083"
+  },
+  {
+    "name": "Fortress Square",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Mall of Lahore",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.529388,
+    "lng": 74.378437,
+    "source": "OpenStreetMap / HOT embedded · node/2944220310"
+  },
+  {
+    "name": "Amanah Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.467003,
+    "lng": 74.315785,
+    "source": "OpenStreetMap / HOT embedded · way/544513085"
+  },
+  {
+    "name": "Xinhua Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.507441,
+    "lng": 74.35401,
+    "source": "OpenStreetMap / HOT embedded · node/5271802175"
+  },
+  {
+    "name": "Gulberg Galleria",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Supreme Court Lahore Registry",
+    "category": "Court",
+    "aliases": [
+      "Supreme Court Lahore",
+      "Lahore Supreme Court Registry"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore High Court",
+    "category": "Court",
+    "aliases": [
+      "LHC",
+      "Lahore Highcourt",
+      "لاہور ہائی کورٹ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.563723,
+    "lng": 74.314805,
+    "source": "OpenStreetMap / HOT embedded · node/2953146416"
+  },
+  {
+    "name": "Lahore District Courts",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Sessions Court Lahore",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.565717,
+    "lng": 74.29986,
+    "source": "OpenStreetMap / HOT embedded · node/4914789573"
+  },
+  {
+    "name": "Aiwan-e-Adal",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Punjab Assembly",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Civil Secretariat",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.568883,
+    "lng": 74.304381,
+    "source": "OpenStreetMap / HOT embedded · way/607183035"
+  },
+  {
+    "name": "Governor House",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Chief Minister Secretariat",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore Development Authority",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Town Hall",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore Passport Office",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Gulberg Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.511182,
+    "lng": 74.342713,
+    "source": "OpenStreetMap / HOT embedded · way/800373035"
+  },
+  {
+    "name": "Model Town Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Johar Town Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.478576,
+    "lng": 74.290102,
+    "source": "OpenStreetMap / HOT embedded · node/5271726910"
+  },
+  {
+    "name": "Civil Lines Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.558017,
+    "lng": 74.323663,
+    "source": "OpenStreetMap / HOT embedded · node/2944220295"
+  },
+  {
+    "name": "Shadman Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Faisal Town Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Garden Town Police Station",
+    "category": "Police station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "NADRA Mega Centre Lahore",
+    "category": "NADRA office",
+    "aliases": [
+      "NADRA Mega Center Lahore"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "NADRA Office Lahore",
+    "category": "NADRA office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "NADRA Executive Centre Lahore",
+    "category": "NADRA office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore Fort",
+    "category": "Landmark",
+    "aliases": [
+      "Shahi Qila",
+      "شاہی قلعہ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Minar-e-Pakistan",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.592556,
+    "lng": 74.309485,
+    "source": "OpenStreetMap / HOT embedded · way/232401426"
+  },
+  {
+    "name": "Lahore Museum",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.568251,
+    "lng": 74.308228,
+    "source": "OpenStreetMap / HOT embedded · way/792447292"
+  },
+  {
+    "name": "Fortress Stadium",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Delhi Gate",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.582066,
+    "lng": 74.326326,
+    "source": "OpenStreetMap / HOT embedded · way/468148454"
+  },
+  {
+    "name": "Bhati Gate",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Mochi Gate",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lohari Gate",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.577303,
+    "lng": 74.31334,
+    "source": "OpenStreetMap / HOT embedded · way/903233028"
+  },
+  {
+    "name": "Roshnai Gate",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.589059,
+    "lng": 74.31124,
+    "source": "OpenStreetMap / HOT embedded · way/604159939"
+  },
+  {
+    "name": "Wazir Khan Hammam",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Badshahi Mosque",
+    "category": "Religious site",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.588126,
+    "lng": 74.309353,
+    "source": "OpenStreetMap / HOT embedded · relation/12271286"
+  },
+  {
+    "name": "Data Darbar",
+    "category": "Religious site",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.578932,
+    "lng": 74.303719,
+    "source": "OpenStreetMap / HOT embedded · relation/8430689"
+  },
+  {
+    "name": "Wazir Khan Mosque",
+    "category": "Religious site",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.583224,
+    "lng": 74.323965,
+    "source": "OpenStreetMap / HOT embedded · relation/8420214"
+  },
+  {
+    "name": "Shalimar Gardens",
+    "category": "Park / garden",
+    "aliases": [
+      "Shalamar Gardens"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.587031,
+    "lng": 74.382118,
+    "source": "OpenStreetMap / HOT embedded · node/7116277007"
+  },
+  {
+    "name": "Jilani Park",
+    "category": "Park / garden",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Bagh-e-Jinnah",
+    "category": "Park / garden",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Race Course Park",
+    "category": "Park / garden",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Greater Iqbal Park",
+    "category": "Park / garden",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Model Town Park",
+    "category": "Park / garden",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore Railway Station",
+    "category": "Railway station",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Allama Iqbal International Airport",
+    "category": "Airport",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.519498,
+    "lng": 74.401024,
+    "source": "OpenStreetMap / HOT embedded · way/822652039"
+  },
+  {
+    "name": "Lahore Garrison University",
+    "category": "University / college",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Punjab University",
+    "category": "University / college",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.569937,
+    "lng": 74.308947,
+    "source": "OpenStreetMap / HOT embedded · way/291409474"
+  },
+  {
+    "name": "Government College University",
+    "category": "University / college",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.573152,
+    "lng": 74.308354,
+    "source": "OpenStreetMap / HOT embedded · way/319651872"
+  },
+  {
+    "name": "University of the Punjab",
+    "category": "University / college",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.493256,
+    "lng": 74.295028,
+    "source": "OpenStreetMap / HOT embedded · way/316465315"
+  },
+  {
+    "name": "Mayo Hospital",
+    "category": "Hospital",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.571212,
+    "lng": 74.316126,
+    "source": "OpenStreetMap / HOT embedded · way/151736920"
+  },
+  {
+    "name": "Services Hospital",
+    "category": "Hospital",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Jinnah Hospital",
+    "category": "Hospital",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore General Hospital",
+    "category": "Hospital",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.454903,
+    "lng": 74.350073,
+    "source": "OpenStreetMap / HOT embedded · way/151735321"
+  },
+  {
+    "name": "Sir Ganga Ram Hospital",
+    "category": "Hospital",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Shaukat Khanum Hospital",
+    "category": "Hospital",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Quaid-e-Azam Library",
+    "category": "Library",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.554564,
+    "lng": 74.331749,
+    "source": "OpenStreetMap / HOT embedded · way/316867818"
+  },
+  {
+    "name": "Punjab Public Library",
+    "category": "Library",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore"
+    ],
+    "lat": 31.567399,
+    "lng": 74.307613,
+    "source": "OpenStreetMap / HOT embedded · way/319651877"
+  },
+  {
+    "name": "DHA Phase 1",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 1",
+      "Defence Phase 1"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 2",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 2",
+      "Defence Phase 2"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 3",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 3",
+      "Defence Phase 3"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 4",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 4",
+      "Defence Phase 4"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 5",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 5",
+      "Defence Phase 5"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 6",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 6",
+      "Defence Phase 6"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 7",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 7",
+      "Defence Phase 7"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 8",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 8",
+      "Defence Phase 8"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 9",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 9",
+      "Defence Phase 9"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 10",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 10",
+      "Defence Phase 10"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 11",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 11",
+      "Defence Phase 11"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 12",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 12",
+      "Defence Phase 12"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "DHA Phase 13",
+    "category": "Housing phase / sector",
+    "aliases": [
+      "DHA Lahore Phase 13",
+      "Defence Phase 13"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District",
+      "Lahore",
+      "DHA Lahore"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Clifton",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": 24.815439,
+    "lng": 67.019089,
+    "source": "OpenStreetMap / HOT embedded · way/788717039"
+  },
+  {
+    "name": "Saddar",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Korangi",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lyari",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Gulshan-e-Iqbal",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "North Nazimabad",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": 24.921436,
+    "lng": 67.035723,
+    "source": "OpenStreetMap / HOT embedded · way/1550811927"
+  },
+  {
+    "name": "Tariq Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Shahrah-e-Faisal",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Dolmen Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lucky One Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": 24.932219,
+    "lng": 67.086308,
+    "source": "OpenStreetMap / HOT embedded · node/5110968790"
+  },
+  {
+    "name": "Sindh High Court",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": 24.856499,
+    "lng": 67.021492,
+    "source": "OpenStreetMap / HOT embedded · node/5107524358"
+  },
+  {
+    "name": "Empress Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Karachi"
+    ],
+    "lat": 24.862098,
+    "lng": 67.029487,
+    "source": "OpenStreetMap / HOT embedded · node/4950372523"
+  },
+  {
+    "name": "Blue Area",
+    "category": "Neighborhood",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "F-6",
+    "category": "Housing phase / sector",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "F-7",
+    "category": "Housing phase / sector",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "F-8",
+    "category": "Housing phase / sector",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "F-10",
+    "category": "Housing phase / sector",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "G-9",
+    "category": "Housing phase / sector",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "G-10",
+    "category": "Housing phase / sector",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Centaurus Mall",
+    "category": "Shopping mall",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Jinnah Super Market",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Supreme Court of Pakistan",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Islamabad High Court",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Faisal Mosque",
+    "category": "Religious site",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Parliament House",
+    "category": "Government office",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory",
+      "Islamabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Raja Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Rawalpindi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Murree Road",
+    "category": "Street / road",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Rawalpindi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Committee Chowk",
+    "category": "Chowk / intersection",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Rawalpindi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Saddar Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Rawalpindi"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Qissa Khwani Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Khyber Pakhtunkhwa",
+      "Peshawar"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Khyber Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Khyber Pakhtunkhwa",
+      "Peshawar"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Peshawar High Court",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Khyber Pakhtunkhwa",
+      "Peshawar"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Balochistan High Court",
+    "category": "Court",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Balochistan",
+      "Quetta"
+    ],
+    "lat": 30.202905,
+    "lng": 67.011104,
+    "source": "OpenStreetMap / HOT embedded · way/436809661"
+  },
+  {
+    "name": "Liaquat Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Balochistan",
+      "Quetta"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Clock Tower",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Faisalabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "D Ground",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Faisalabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Hussain Agahi Bazaar",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Multan"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Ghanta Ghar",
+    "category": "Landmark",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Multan"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Iqbal Manzil",
+    "category": "Historical site",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Sialkot"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Satellite Town",
+    "category": "Town",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Gujranwala"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Resham Gali",
+    "category": "Market / bazaar",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh",
+      "Hyderabad"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Lahore",
+    "category": "City",
+    "aliases": [
+      "Lahore City",
+      "لاہور"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab",
+      "Lahore District"
+    ],
+    "lat": 31.558,
+    "lng": 74.35071,
+    "source": "GeoNames embedded · 1172451"
+  },
+  {
+    "name": "Lahore District",
+    "category": "District",
+    "aliases": [],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab"
+    ],
+    "lat": null,
+    "lng": null,
+    "source": "Lexical seed · coordinate not confirmed"
+  },
+  {
+    "name": "Karachi",
+    "category": "City",
+    "aliases": [
+      "کراچی"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh"
+    ],
+    "lat": 24.8608,
+    "lng": 67.0104,
+    "source": "GeoNames embedded · 1174872"
+  },
+  {
+    "name": "Islamabad",
+    "category": "City",
+    "aliases": [
+      "اسلام آباد"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Islamabad Capital Territory"
+    ],
+    "lat": 33.72148,
+    "lng": 73.04329,
+    "source": "GeoNames embedded · 1176615"
+  },
+  {
+    "name": "Rawalpindi",
+    "category": "City",
+    "aliases": [
+      "راولپنڈی"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab"
+    ],
+    "lat": 33.59733,
+    "lng": 73.0479,
+    "source": "GeoNames embedded · 1166993"
+  },
+  {
+    "name": "Faisalabad",
+    "category": "City",
+    "aliases": [
+      "Lyallpur",
+      "فیصل آباد"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab"
+    ],
+    "lat": 31.41554,
+    "lng": 73.08969,
+    "source": "GeoNames embedded · 1179400"
+  },
+  {
+    "name": "Multan",
+    "category": "City",
+    "aliases": [
+      "ملتان"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab"
+    ],
+    "lat": 30.19679,
+    "lng": 71.47824,
+    "source": "GeoNames embedded · 1169825"
+  },
+  {
+    "name": "Peshawar",
+    "category": "City",
+    "aliases": [
+      "پشاور"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Khyber Pakhtunkhwa"
+    ],
+    "lat": 34.008,
+    "lng": 71.57849,
+    "source": "GeoNames embedded · 1168197"
+  },
+  {
+    "name": "Quetta",
+    "category": "City",
+    "aliases": [
+      "کوئٹہ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Balochistan"
+    ],
+    "lat": 30.18414,
+    "lng": 67.00141,
+    "source": "GeoNames embedded · 1167528"
+  },
+  {
+    "name": "Sialkot",
+    "category": "City",
+    "aliases": [
+      "سیالکوٹ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab"
+    ],
+    "lat": 32.49268,
+    "lng": 74.53134,
+    "source": "GeoNames embedded · 1164909"
+  },
+  {
+    "name": "Gujranwala",
+    "category": "City",
+    "aliases": [
+      "گوجرانوالہ"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Punjab"
+    ],
+    "lat": 32.15567,
+    "lng": 74.18705,
+    "source": "GeoNames embedded · 1177662"
+  },
+  {
+    "name": "Hyderabad",
+    "category": "City",
+    "aliases": [
+      "حیدرآباد"
+    ],
+    "hierarchy": [
+      "Pakistan",
+      "Sindh"
+    ],
+    "lat": 25.39689,
+    "lng": 68.37718,
+    "source": "GeoNames embedded · 1176734"
+  }
+]
