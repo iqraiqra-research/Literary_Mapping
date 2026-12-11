@@ -1,0 +1,8 @@
+V22 verification in current session (Node.js; no live model inference)
+PASS node --check on all four supplementary JS files.
+PASS deterministic resolver: synthetic London passage resolves London (fixture), The Savoy, Trafalgar Square, National Gallery, Victoria Park using bundled facility records.
+PASS negative passage: standalone articles, Victoria as person, generic gallery, Hope produce no geographical results in the fixture index.
+PASS Victoria Park without geographical context remains unresolved.
+PASS institutional sentence 'The National Gallery acquired a painting' produces no mapped location.
+These are targeted fixture tests, not a full gazetteer or real-book benchmark. Coordinates in bundled records were not independently rechecked in this session. Full Home Fire PDF, live NER/NLI, browser rendering, speed comparison, precision/recall/F1 remain untested. Previous V21 test results are historical, not V22 evidence.
+PASS syntax check of 1 inline executable HTML scripts.
