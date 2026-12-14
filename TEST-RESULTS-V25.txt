@@ -1,0 +1,149 @@
+PASS The boy walked home.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS Hope filled her heart. Liberty was important to him.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS Ali smiled at Fatima. Hassan opened the door. Sara spoke to Khan.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS Rose was her friend.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She spoke to Ali.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She was waiting for Fatima.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She walked to Ali.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS He met Jordan. Jordan smiled at her.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She travelled to Jordan.
+  expected: ["Jordan"]
+  V24: []
+  V25: ["Jordan"]
+  unresolved: 
+PASS Paris was her daughter’s name.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS They travelled to Paris, France.
+  expected: ["Paris"]
+  V24: ["France"]
+  V25: ["Paris"]
+  unresolved: 
+PASS They travelled to Paris, Texas.
+  expected: ["Paris"]
+  V24: []
+  V25: ["Paris"]
+  unresolved: 
+PASS They travelled to Paris.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: Paris (Unresolved · Competing geographical identities without sufficient contextual separation)
+PASS She entered the garden. They went to the market.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She lived in Garden Town, Lahore.
+  expected: ["Garden Town","Lahore"]
+  V24: ["Garden Town"]
+  V25: ["Garden Town","Lahore"]
+  unresolved: 
+PASS She visited Barkat Market in Lahore.
+  expected: ["Barkat Market","Lahore"]
+  V24: ["Barkat Market"]
+  V25: ["Barkat Market","Lahore"]
+  unresolved: 
+PASS They gathered outside Lahore High Court.
+  expected: ["Lahore High Court"]
+  V24: ["Lahore High Court"]
+  V25: ["Lahore High Court"]
+  unresolved: 
+PASS The National Gallery acquired a painting.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She visited National Gallery in London. She walked through Victoria Park. They stayed at the Savoy. She walked down to Trafalgar Square.
+  expected: ["National Gallery","London","Victoria Park","the Savoy","Trafalgar Square"]
+  V24: ["London","National Gallery","Trafalgar Square","Victoria Park","the Savoy"]
+  V25: ["London","National Gallery","Trafalgar Square","Victoria Park","the Savoy"]
+  unresolved: 
+PASS They drove to Hyderabad, India.
+  expected: ["Hyderabad"]
+  V24: ["India"]
+  V25: ["Hyderabad"]
+  unresolved: 
+PASS They drove to Hyderabad, Pakistan.
+  expected: ["Pakistan"]
+  V24: ["Pakistan"]
+  V25: ["Pakistan"]
+  unresolved: Hyderabad (Unresolved · Competing geographical identities without sufficient contextual separation)
+PASS They drove to the city of Hyderabad, Pakistan.
+  expected: ["Hyderabad","Pakistan"]
+  V24: ["Pakistan"]
+  V25: ["Hyderabad","Pakistan"]
+  unresolved: 
+PASS They travelled to London. They arrived to stay at the Savoy. She walked down to Trafalgar Square to see the National Gallery, and they set off for Victoria Park.
+  expected: ["London","the Savoy","Trafalgar Square","the National Gallery","Victoria Park"]
+  V24: ["London","Trafalgar Square","Victoria Park","the National Gallery","the Savoy"]
+  V25: ["London","Trafalgar Square","Victoria Park","the National Gallery","the Savoy"]
+  unresolved: 
+PASS Victoria opened the door. Smith was her friend. They visited Smith College in Massachusetts.
+  expected: ["Smith College","Massachusetts"]
+  V24: ["Massachusetts","Smith College"]
+  V25: ["Massachusetts","Smith College"]
+  unresolved: 
+PASS The traveller imagined an unknown fictional place called Neverland.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS She travelled to Jordan. Jordan spoke to her. She travelled to Jordan.
+  expected: ["Jordan","Jordan"]
+  V24: []
+  V25: ["Jordan","Jordan"]
+  unresolved: 
+PASS She gazed at Rose.
+  expected: []
+  V24: ["Rose"]
+  V25: []
+  unresolved: 
+PASS They walked through a place called Rose.
+  expected: []
+  V24: []
+  V25: []
+  unresolved: 
+PASS secondary neural non-place verdict vetoes a source match and LOC annotation.
+PASS render/cache guard blocks changed coordinates and old version rows.
+PASS coordinate-bearing unsourced legacy record cannot enter map.
+PASS production NER offset parser rejects wrong/repeated-span guesses, standalone WordPiece fragments, O tags, and duplicate windows.
+PASS full facility name preserves leading article.
+V24 controlled target-mention map decisions (NOT corpus-wide extraction accuracy): TP=17, FP=3, FN=9; precision=85.0%, recall=65.4%, F1=73.9%.
+V25 controlled target-mention map decisions (NOT corpus-wide extraction accuracy): TP=26, FP=0, FN=0; precision=100.0%, recall=100.0%, F1=100.0%.
+28/28 annotated integration examples matched their expected map outputs. Controlled engine execution elapsed 283 ms including both versions; NOT live inference or real-book timing.
+Imported fixture: 293 GeoNames rows (includes administrative district records), 133 OSM/HOT rows from application's actual embedded data. Test used supplied annotations and simulated semantic decisions. Targets are selected test mentions; the expected set is not an exhaustive annotation of every geographic word in each sentence. No live neural inference, full book, coordinate accuracy benchmark, or real browser/Leaflet rendering tested.
