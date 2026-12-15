@@ -1,0 +1,13 @@
+{"text":"She visited the National\nGallery in London.","expected":["the National\nGallery"],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":["the National\nGallery"],"unresolved":[]}}
+{"text":"Victoria Park was filled with music in London.","expected":["Victoria Park"],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":["Victoria Park"],"unresolved":[]}}
+{"text":"The National Gallery stood nearby in London.","expected":["The National Gallery"],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":["The National Gallery"],"unresolved":[]}}
+{"text":"Lahore was once described as a historic city.","expected":["Lahore"],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":["Lahore"],"unresolved":[]}}
+{"text":"She travelled to Bombay.","expected":["Bombay"],"v26":{"mapped":[],"unresolved":["Bombay"]},"v27":{"mapped":["Bombay"],"unresolved":[]}}
+{"text":"She travelled to Calcutta.","expected":["Calcutta"],"v26":{"mapped":[],"unresolved":["Calcutta"]},"v27":{"mapped":["Calcutta"],"unresolved":[]}}
+{"text":"She travelled to Florida.","expected":["Florida"],"v26":{"mapped":[],"unresolved":["Florida"]},"v27":{"mapped":["Florida"],"unresolved":[]}}
+{"text":"Victoria smiled at her.","expected":[],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":[],"unresolved":[]}}
+{"text":"The gallery displayed paintings.","expected":[],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":[],"unresolved":[]}}
+{"text":"She gazed at Rose.","expected":[],"v26":{"mapped":[],"unresolved":[]},"v27":{"mapped":[],"unresolved":[]}}
+{"text":"She travelled to a city called Caspatyrus.","expected":[],"v26":{"mapped":[],"unresolved":["Caspatyrus"]},"v27":{"mapped":[],"unresolved":["Caspatyrus"]}}
+Target mention counts: [{"tp":0,"fp":0,"fn":7},{"tp":7,"fp":0,"fn":0}]
+Controlled synthetic cases, selected mentions only; supplied NER annotations and simulated contextual decisions. Not a held-out full-book benchmark.

@@ -1,0 +1,14 @@
+GeoNames source record URLs:
+https://www.geonames.org/2643743/london.html
+https://www.geonames.org/6058560/london.html
+https://www.geonames.org/2988507/paris.html
+https://www.geonames.org/4717560/paris.html
+https://www.geonames.org/248816/hashemite-kingdom-of-jordan.html
+https://www.geonames.org/1269843/hyderabad.html
+https://www.geonames.org/1168579/islamic-republic-of-pakistan.html
+https://www.geonames.org/6619833/national-gallery.html
+https://www.geonames.org/6619832/trafalgar-square.html
+https://www.wikidata.org/wiki/Q429540
+https://www.wikidata.org/wiki/Q746639
+Other existing bundled reference records are identified by their URLs inside litgeo-adapter.js.
+Data attribution: https://www.geonames.org/export/ (GeoNames, CC BY 4.0); https://www.openstreetmap.org/copyright (OSM contributors, ODbL). Prior geographical dataset snapshots remain embedded. Representative coordinates are not guaranteed current or exact. The world GeoNames download was unavailable; no blanket worldwide independent verification is claimed.

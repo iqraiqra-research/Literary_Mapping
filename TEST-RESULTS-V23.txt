@@ -1,0 +1,4 @@
+PASS: JavaScript syntax (inline executable script and performance module)
+PASS: no geoCancel references in HTML
+PASS (mocked): all-book processing, duplicate content reuse, cached reopening, single final render, failure continuation, fallback controls, multi-file upload
+NOT TESTED: real browser/CDN model execution, live speed benchmark, real-book accuracy.

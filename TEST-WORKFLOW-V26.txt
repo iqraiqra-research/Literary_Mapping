@@ -1,0 +1,5 @@
+PASS Adaptive inference shrinks rejected batches, preserves ordering and offsets; exact duplicate windows use 4 simulated inference items instead of 10 over two requests.
+PASS 100,000 page-reference lookups match original linear search, including gaps.
+Synthetic page lookup benchmark: 1,500 pages, 100,000 offsets, median of 5 runs; V23 linear 83.42 ms; V24 binary 6.72 ms. Node v22.16.0. Not a full-book inference benchmark.
+PASS Two identical uploads: one simulated extraction and one simulated geographical analysis; both books complete automatically.
+PASS Reopening two saved books invokes no new simulated AI analysis.
