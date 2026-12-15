@@ -1,0 +1,1 @@
+<View><Header value="Review every entity, including missed entities. Seed labels are suggestions only."/><Text name="text" value="$text"/><Labels name="ner" toName="text"><Label value="PERSON"/><Label value="GPE"/><Label value="LOC"/><Label value="FAC"/><Label value="ORG"/><Label value="FICTIONAL_PLACE"/></Labels></View>

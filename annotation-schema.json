@@ -1,0 +1,43 @@
+{
+  "primary_labels": [
+    "PERSON",
+    "GPE",
+    "LOC",
+    "FAC",
+    "ORG",
+    "FICTIONAL_PLACE",
+    "O"
+  ],
+  "span_format": "page-local Python Unicode code point offsets [start,end); validate before training",
+  "linking_fields": [
+    "book",
+    "page",
+    "chapter",
+    "start",
+    "end",
+    "raw",
+    "primary_label",
+    "category",
+    "historical_name",
+    "canonical_name",
+    "country",
+    "province",
+    "district",
+    "city",
+    "latitude",
+    "longitude",
+    "source",
+    "source_id",
+    "annotation_provenance",
+    "verification_status",
+    "uncertainty",
+    "narrative_function"
+  ],
+  "coordinate_rule": "nullable until source-backed identity is established",
+  "provenance": [
+    "weak_seed",
+    "reviewed",
+    "adjudicated"
+  ],
+  "training_requires": "reviewed annotation export; predictions are never treated as labels"
+}
