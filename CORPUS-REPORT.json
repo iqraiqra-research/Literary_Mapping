@@ -1,0 +1,121 @@
+{
+  "corpus": [
+    {
+      "book": "City of Sin",
+      "pages": 378,
+      "pages_with_text": 368,
+      "characters": 769292,
+      "weak_labels": 357
+    },
+    {
+      "book": "Written in",
+      "pages": 231,
+      "pages_with_text": 229,
+      "characters": 287037,
+      "weak_labels": 287
+    },
+    {
+      "book": "Home fire",
+      "pages": 296,
+      "pages_with_text": 279,
+      "characters": 401521,
+      "weak_labels": 419
+    },
+    {
+      "book": "twilight",
+      "pages": 226,
+      "pages_with_text": 214,
+      "characters": 470220,
+      "weak_labels": 490
+    },
+    {
+      "book": "The Last White",
+      "pages": 97,
+      "pages_with_text": 95,
+      "characters": 173412,
+      "weak_labels": 130
+    },
+    {
+      "book": "A God",
+      "pages": 270,
+      "pages_with_text": 266,
+      "characters": 526244,
+      "weak_labels": 565
+    },
+    {
+      "book": "A Season",
+      "pages": 145,
+      "pages_with_text": 143,
+      "characters": 491840,
+      "weak_labels": 574
+    }
+  ],
+  "class_counts": {
+    "0": 1976,
+    "1": 846
+  },
+  "held_out_book_results": [
+    {
+      "book": "City of Sin",
+      "examples": 357,
+      "correct": 267
+    },
+    {
+      "book": "Written in",
+      "examples": 287,
+      "correct": 262
+    },
+    {
+      "book": "Home fire",
+      "examples": 419,
+      "correct": 370
+    },
+    {
+      "book": "twilight",
+      "examples": 490,
+      "correct": 448
+    },
+    {
+      "book": "The Last White",
+      "examples": 130,
+      "correct": 123
+    },
+    {
+      "book": "A God",
+      "examples": 565,
+      "correct": 448
+    },
+    {
+      "book": "A Season",
+      "examples": 574,
+      "correct": 494
+    }
+  ],
+  "weak_label_metrics": {
+    "0": {
+      "precision": 0.8789932236205228,
+      "recall": 0.9190283400809717,
+      "f1-score": 0.8985650667986146,
+      "support": 1976.0
+    },
+    "1": {
+      "precision": 0.7883597883597884,
+      "recall": 0.7044917257683215,
+      "f1-score": 0.7440699126092385,
+      "support": 846.0
+    },
+    "accuracy": 0.8547129695251595,
+    "macro avg": {
+      "precision": 0.8336765059901556,
+      "recall": 0.8117600329246466,
+      "f1-score": 0.8213174897039266,
+      "support": 2822.0
+    },
+    "weighted avg": {
+      "precision": 0.8518224630852355,
+      "recall": 0.8547129695251595,
+      "f1-score": 0.8522493685547406,
+      "support": 2822.0
+    }
+  }
+}
