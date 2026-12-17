@@ -1,36 +1,97 @@
-LITERARY MAPPING – LITERARY INTELLIGENCE ATLAS V21
-Selected-book analysis, splash screen and persistent cache optimization
+LITERARY MAPPING / LITERARY INTELLIGENCE ATLAS V30
+Lahore Garrison University | Iqra Iqbal
 
-DEPLOYMENT
-1. Extract this ZIP.
-2. Replace index.html in the existing GitHub Pages repository with the included index.html.
-3. Commit the replacement and open the deployed HTTPS website. Refresh once if the browser is serving an old page.
-4. The JavaScript modules in this archive are embedded in index.html, so uploading the separate JS files is optional. They are supplied for inspection and future development. Do not add additional script tags for them.
-5. Keep using the same website origin and browser profile to retain the existing book library and caches. Private browsing, storage eviction, clearing site data or moving to a different origin can remove or isolate cached results.
+QUICK START (FREE LOCAL BROWSER MODE)
+Extract this ZIP. Replace your GitHub Pages index.html with this index.html.
+The HTML includes the V30 JavaScript modules, inherited GeoNames and OSM/HOT
+snapshots, and the existing browser NER, semantic, reader and emotion analysis.
+No API key needed. Internet is needed for existing external models, JS and tiles.
+New and saved books are processed on splash (selected saved book first).
+Identical books reuse cached extraction and completed analysis.
 
-WORKFLOW
-- The last successfully opened book (or first saved book on the first visit) is selected at startup. Only that book is analysed when necessary.
-- A new or outdated book is analysed on the existing LGU-branded splash screen. For multiple uploaded files, the final uploaded book is selected; the others are saved and analysed when selected.
-- Progress is calculated from seven completed workflow stages and actual processed work within stages, not a predicted elapsed-time percentage. Model loading shows a descriptive stage until the worker reports readiness.
-- Completed cached results open without repeating NER. Compatible completed V20 results are retained because the model identities and geographical data version are unchanged. New cache entries use SHA-256 of the extracted text plus the geographical engine version. The cache stores final mentions, verified/source-backed records, unresolved locations and audit information.
-- The geographical trie/index is cached in IndexedDB. NER checkpoints are saved after groups of 32 original windows and after full extraction. Successful exact-context NLI classifications are also cached per book; a retry can resume saved work.
-- Downloaded model files use Transformers.js browser caching (Cache API where supported), not a custom IndexedDB model-binary store. Storage availability and browser eviction are outside the application's control.
-- The original BERT NER and MobileBERT NLI models and q8 quantization are retained. NER attempts WebGPU where available, falls back to WASM if unsupported, and requests up to four windows together; sequential inference is used when batching is unsupported. Oversized windows are checked with the model tokenizer and recursively split with overlap rather than silently truncated. Secondary NLI remains on its original WASM backend and is restricted to the existing uncertain-candidate logic, with exact-context duplicate elimination.
-- Cancel stops an active worker request; cancellation during indexing or deterministic processing takes effect at the next cancellation check. Retry resumes valid checkpoints where available. Failure or unreadable PDF pages produces a clearly labelled limited-analysis state, not full success. Continue opens the available reader and results. OCR is not included; scanned PDF pages may need an OCR text layer.
-- Workspace rendering occurs while the splash is visible. The dedicated Map tab retains its original lazy Leaflet initialization and builds its layers from already completed results when opened. No new geographical inference is required on tab opening.
-- Existing geographical ranking, coordinate source data, thresholds, categories, city/town filters, literary tools, branding and attribution were deliberately retained. No independent geocoding verification, new gazetteer coverage or guaranteed accuracy improvement is claimed.
+OPENAI ENHANCED / ADVANCED RESEARCH (cloud, optional, paid API)
+1. Extract ZIP to your computer. Install Python 3.
+2. Set OPENAI_API_KEY in your terminal environment (never in index.html):
+   macOS/Linux: export OPENAI_API_KEY='your-key'
+   PowerShell: $env:OPENAI_API_KEY='your-key'
+3. Run: python serve_local.py
+4. Open http://127.0.0.1:8765/index.html
+5. Upload your books (local origin has a separate browser library).
+6. In Map > OpenAI geographical intelligence select OpenAI API (secure proxy),
+   OpenAI enhanced or Advanced research, endpoint
+   http://127.0.0.1:8765/api/litgeo and model gpt-5-mini.
+7. Tick the consent checkbox, Test connection (synthetic text only), then
+   Enable and reanalyse. This reloads and reanalyses all existing books.
+   Cloud text can incur API charges; obtain permission to send the books.
+   A ChatGPT subscription does not automatically include API credits.
+8. Use local AI only to disable. No key is stored in a browser.
 
-TIMING DIAGNOSTICS
-The browser console logs "LitGeo timing (milliseconds)" after a completed or limited run. The book record stores available index, NER including load, first model readiness, post-ready NER, context, resolution, analysis and rendering durations up to the storage write. Console totals include the storage wait. On a result-cache hit, inference timings are not re-reported as new work. Timing measurements depend on device, network, book and browser cache state.
+The loopback proxy keeps the API key on the server, uses a fixed OpenAI
+Responses API URL, strict server-side JSON Schema, an allowlist of models
+(configurable using LITGEO_OPENAI_MODELS), store:false, a bounded timeout and
+one retry for HTTP 429. No CORS support or public deployment is provided.
+To deploy paid cloud mode to a public site, use your own authenticated
+HTTPS API backend implementing the documented /api/litgeo contract,
+with per-user authentication, limits, CORS, and billing controls.
+Do not expose the included loopback proxy or an unrestricted inference server
+publicly. The standalone GitHub Pages app remains usable in free local mode.
 
-TESTING AND LIMITATIONS
-See TEST-RESULTS.txt. The available environment could not reach the JavaScript/model CDN (DNS resolution failed), and Chromium navigation was blocked by administrator policy. Therefore full application/browser execution, actual model download/inference, live GPU speed, map interactions, and comparative book accuracy and performance benchmarks could not be tested. Controlled Node.js tests used the actual deterministic resolver, workflow and content hashing, with simulated DOM, IndexedDB and model responses. These are functional regression checks, not an empirical geographical accuracy or performance benchmark. No percentage speedup or accuracy score is asserted. The first uncached long-book analysis can still take substantial time; the main gains are reduced repeated work and an explicit waiting/error workflow.
+LOCAL GPT-OSS (optional, suitable memory/hardware required)
+Install Ollama and run ollama pull gpt-oss:20b; ensure Ollama is running.
+Start python serve_local.py. In the local page, choose Local GPT-OSS and
+http://127.0.0.1:8765/v1/chat/completions, model gpt-oss:20b; consent and enable.
+You may use gpt-oss:120b on sufficient hardware. Local inference sends passages
+to your chosen service; cloud service selection is not free or private by default.
+No weights or paid API key are bundled. Model availability depends on the provider.
 
-PACKAGED FILES
-index.html — complete application, with embedded modules and existing geographical datasets
-litgeo-engine.js — deterministic extraction/resolution engine with progress hooks
-litgeo-adapter.js — geographical index construction and map rendering adapter (overridden workflow functions are retained for source compatibility)
-litgeo-ner-worker.js — embedded neural worker source
-litgeo-performance.js — selected-book splash, progress and cache workflow
-TEST-RESULTS.txt — controlled test results
-README.txt — this file
+NEW V30 ARCHITECTURE
+Independent full-text discovery sends overlapping paragraph-aware windows
+to the selected language model, including passages that primary NER missed.
+Every annotation must contain an exact original surface, occurrence index and
+quote covering that occurrence. Validated spans preserve UTF-16 offsets and
+merge with existing local NER and gazetteer candidates. Detailed labels and
+annotation evidence remain in the private local book record. Negative
+annotations veto matching exact occurrences. The discovery score is an internal
+adapter weight, not a calibrated model confidence. Fictional/person annotations
+are excluded; ordinary words remain blocked by grammar and contextual rules.
+The V29 hard context gates and source-backed record verification remain.
+No OpenAI-generated coordinates are accepted. The new review pathway has
+no 96-candidate cap; Advanced research also reviews accepted candidates.
+If a response fails, a clearly labelled limited result is available and
+incomplete results are not cached as complete. Valid individual discovery
+responses and reviewed candidate batches are cached for resumable local use.
+API usage counters report returned token counts for new calls; cache hits
+are separately counted and not charged again by the application. No fixed
+cost estimate is included because provider pricing and tokens vary.
+Enhanced and research may be SLOWER than local mode; accuracy and speed
+have not been established from live model measurements.
+Map popups remain short, with existing Read navigation. Categories remain
+independent; verified features are displayed by the existing map renderer.
+
+PRIVATE TRAINING
+Use your own private task JSON from V28 or regenerate via prepare_annotations.py.
+Optional: with the local cloud proxy running:
+  python preannotate_v30.py PRIVATE.json SUGGESTIONS.json --allow-cloud-passage-inference
+  Add --limit 3 for a small initial trial.
+Open annotation-review.html or Label Studio; review every suggestion and
+add missing entities. The CLI converts detailed categories to the six broad
+training labels and preserves Unicode character offsets. Existing reviewed
+tasks are never overwritten. For optional GLiNER/local GPT-OSS use
+preannotate_open_models.py (see README-V29).
+Use PakLitGeo_Training.ipynb (GPU optional but recommended) to train on
+reviewed data and deploy using deploy_model.py. No new trained weights
+were generated in this release. Do not publish copyrighted books/tasks.
+
+TEST AND LIMITATIONS
+See TEST-RESULTS-V30.txt and MODEL-CARD-V30.md.
+Actual Home Fire excerpt tested with supplied target annotations and
+simulated contextual decisions; all 12 requested locations passed mapping
+verification in that controlled test. It is not a live AI recall measurement.
+OpenAI and GPT-OSS were not executed against real models here. The cloud
+proxy was tested against a mocked response; browser launch failed because
+Chromium executable was unavailable. Existing source snapshots are retained.
+No new Overture/Wikidata/WHG dataset downloads, global coordinate audit,
+OCR, embedding integration, function-calling or actual model fine-tuning
+were implemented. Window sizing is character-bounded, not model-token-counted.
+The existing estimated-work splash progression remains, not elapsed-time
+prediction. No full-book cold/warm live timing or accuracy claim is made.

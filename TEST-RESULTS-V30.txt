@@ -1,0 +1,70 @@
+V30 controlled regression tests — 17 December 2026
+New V30 groups and actual Home Fire verification (supplied annotations):
+PASS Consent and HTTPS/loopback endpoint restrictions.
+PASS All text covered, including final window and Unicode.
+PASS Exact mention, occurrence, evidence and word boundaries enforced.
+PASS Structured OpenAI request and cache reuse, usage from response.
+PASS Rate limit stops incomplete discovery without a successful result.
+PASS Independent discovery recovers a place with zero primary NER spans and rejects same-name person.
+PASS Explicit negative annotation blocks same-occurrence marker.
+PASS V30 review does not silently impose V29 96-candidate budget.
+PASS London facilities mapped through verified sources with supplied annotations and no primary NER.
+Actual Home Fire passage (supplied target NER labels / simulated semantic classifications; not live inference):
+Amherst: mapped
+Massachusetts: mapped
+Europe: mapped
+Helsinki: mapped
+Dubai: mapped
+London: mapped
+Smith College: mapped
+the Savoy: mapped
+Trafalgar Square: mapped
+the National Gallery: mapped
+Victoria Park: mapped
+Pakistan: mapped
+9 targeted V30 test groups passed. No real model calls.
+
+Inherited V29 targeted regression groups:
+PASS Default is browser only; invalid or non-consented endpoints blocked.
+PASS Fabricated IDs, wrong offsets, wrong-occurrence quotes, invented evidence rejected.
+PASS Real request construction and structured final-response parsing with mocked endpoint.
+PASS Circuit breaker avoids repeated failed inference requests.
+PASS Uncertain real-world occurrence recovered with supplied positive contextual review and original indexed record.
+PASS GPT selection alone cannot map ambiguous Paris without hierarchy evidence.
+PASS Hard PERSON veto never enters advanced review.
+PASS A model and NER name prediction without independent spatial or descriptive evidence cannot map a vague personal/geographical name.
+PASS Invalid model response cannot authorize a marker even if adapter is bypassed.
+PASS Endpoint failure retains baseline result and records unavailable status.
+10/10 targeted V29 groups passed. Mocked endpoint and supplied NLP annotations; no live GPT-OSS inference or corpus-wide accuracy claim.
+
+Inherited controlled validation summary:
+PASS production NER offset parser rejects wrong/repeated-span guesses, standalone WordPiece fragments, O tags, and duplicate windows.
+PASS full facility name preserves leading article.
+V24 controlled target-mention map decisions (NOT corpus-wide extraction accuracy): TP=17, FP=3, FN=9; precision=85.0%, recall=65.4%, F1=73.9%.
+V26 controlled target-mention map decisions (NOT corpus-wide extraction accuracy): TP=26, FP=0, FN=0; precision=100.0%, recall=100.0%, F1=100.0%.
+28/28 annotated integration examples matched their expected map outputs. Controlled engine execution elapsed 275 ms including both versions; NOT live inference or real-book timing.
+Imported fixture: 293 GeoNames rows (includes administrative district records), 133 OSM/HOT rows from application's actual embedded data. Test used supplied annotations and simulated semantic decisions. Targets are selected test mentions; the expected set is not an exhaustive annotation of every geographic word in each sentence. No live neural inference, full book, coordinate accuracy benchmark, or real browser/Leaflet rendering tested.
+
+Workflow:
+PASS Adaptive inference shrinks rejected batches, preserves ordering and offsets; exact duplicate windows use 4 simulated inference items instead of 10 over two requests.
+PASS 100,000 page-reference lookups match original linear search, including gaps.
+Synthetic page lookup benchmark: 1,500 pages, 100,000 offsets, median of 5 runs; V23 linear 125.05 ms; V24 binary 5.00 ms. Node v24.24.0. Not a full-book inference benchmark.
+PASS Two identical uploads: one simulated extraction and one simulated geographical analysis; both books complete automatically.
+PASS Reopening two saved books invokes no new simulated AI analysis.
+
+Cloud proxy and annotation conversion:
+PASS Responses API proxy constructs fixed strict JSON Schema and returns usage (mocked upstream).
+PASS Untrusted origin and non-allowlisted model blocked.
+PASS Missing key handled without outbound requests.
+PASS Private annotation conversion preserves original Unicode offsets and training label.
+
+Local tools:
+PASS Local same-origin bridge forwarded a sanitized request and returned JSON from synthetic upstream.
+PASS Local bridge rejects unapproved origins.
+PASS Local static server does not expose other project files.
+PASS Private annotation validator preserves exact full spans and rejects unsupported labels or token fragments.
+PASS Private annotation windowing covers complete text without gaps.
+
+Source syntax: two executable inline scripts passed Node syntax checks, plus standalone JS modules.
+Browser test attempted but Chromium executable /usr/lib/chromium/chromium unavailable. No browser rendering benchmark.
+No live model inference, full-book speed measurement, new model training, OCR or new coordinate survey performed.

@@ -1,0 +1,10 @@
+V30: OpenAI Responses API and Structured Outputs:
+https://developers.openai.com/api/docs/guides/structured-outputs
+https://developers.openai.com/api/docs/models/gpt-5-mini
+OpenAI API is a hosted service subject to its terms and pricing. No API
+model weights or credentials redistributed.
+GPT-OSS open weights are optional: https://openai.com/index/introducing-gpt-oss/
+See SOURCES-LICENSES-V29.txt and SOURCES-V25.txt for inherited components
+and data attributions (GeoNames CC BY 4.0, OpenStreetMap contributors ODbL).
+No new geographical datasets bundled. No literary PDF or extracted literary
+passage is included in the ZIP. The test accepts a private text path.

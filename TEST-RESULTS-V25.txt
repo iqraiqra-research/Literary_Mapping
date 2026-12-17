@@ -145,5 +145,5 @@ PASS production NER offset parser rejects wrong/repeated-span guesses, standalon
 PASS full facility name preserves leading article.
 V24 controlled target-mention map decisions (NOT corpus-wide extraction accuracy): TP=17, FP=3, FN=9; precision=85.0%, recall=65.4%, F1=73.9%.
 V26 controlled target-mention map decisions (NOT corpus-wide extraction accuracy): TP=26, FP=0, FN=0; precision=100.0%, recall=100.0%, F1=100.0%.
-28/28 annotated integration examples matched their expected map outputs. Controlled engine execution elapsed 360 ms including both versions; NOT live inference or real-book timing.
+28/28 annotated integration examples matched their expected map outputs. Controlled engine execution elapsed 275 ms including both versions; NOT live inference or real-book timing.
 Imported fixture: 293 GeoNames rows (includes administrative district records), 133 OSM/HOT rows from application's actual embedded data. Test used supplied annotations and simulated semantic decisions. Targets are selected test mentions; the expected set is not an exhaustive annotation of every geographic word in each sentence. No live neural inference, full book, coordinate accuracy benchmark, or real browser/Leaflet rendering tested.

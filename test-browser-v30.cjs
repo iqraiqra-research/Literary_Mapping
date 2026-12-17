@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');
+(async()=>{
+const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});const page=await browser.newPage();let errors=[],failed=[];page.on('pageerror',e=>errors.push(e.message));page.on('requestfailed',r=>failed.push(r.url().split('?')[0].slice(0,200)));await page.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded',timeout:45000});await page.waitForTimeout(2500);const status=await page.evaluate(()=>({title:document.title,newAI:!!window.V30AI,mode:document.getElementById('v30Mode')?.value,splash:document.getElementById('loadMessage')?.textContent,model:document.getElementById('v29Model')?.value}));console.log(JSON.stringify({status,errors,failed:failed.slice(0,12)},null,2));await browser.close();if(errors.length||!status.newAI)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exitCode=1;});
